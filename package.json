@@ -1,0 +1,1 @@
+{"name": "bmi-cli", "version": "0.1.0", "description": "CLI for BMI calculation", "bin": {"bmi": "./bmi.js"}, "main": "bmi.js", "scripts": {"start": "node bmi.js"}, "keywords": ["bmi", "calculator", "health", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
